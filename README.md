@@ -16,7 +16,7 @@
 - ♿ Focused on **accessibility (WCAG)** and **performance (Core Web Vitals)**
 - 🎨 I turn Figma layouts into fast, maintainable websites and work closely with marketing teams
 - 🔌 Experienced integrating third-party tools, APIs and widgets into WordPress
-- 🛠️ Comfortable on the server side too: Linux, Nginx, PHP-FPM, MySQL, AWS, Google Cloud and Cloudflare
+- 🛠️ Comfortable on the server side too: Linux, Nginx, Apache, PHP-FPM, MySQL, AWS, Google Cloud and Cloudflare
 - 📍 São José dos Campos, Brazil
 
 ### 🧰 Tech stack
@@ -33,7 +33,11 @@
 
 **Infrastructure & DevOps**
 
-<p><img src="https://skillicons.dev/icons?i=linux,nginx,docker,aws,gcp,cloudflare,bash" alt="Linux, Nginx, Docker, AWS, Google Cloud, Cloudflare, Bash" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,nginx,docker,aws,gcp,cloudflare,bash" alt="Linux, Nginx, Docker, AWS, Google Cloud, Cloudflare, Bash" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" height="48" />
+</p>
 
 **Tools & AI**
 
