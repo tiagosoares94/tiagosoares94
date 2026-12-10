@@ -16,7 +16,7 @@
 - ♿ Focused on **accessibility (WCAG)** and **performance (Core Web Vitals)**
 - 🎨 I turn Figma layouts into fast, maintainable websites and work closely with marketing teams
 - 🔌 Experienced integrating third-party tools, APIs and widgets into WordPress
-- 🛠️ Comfortable on the server side too: Linux, Nginx, PHP-FPM, MySQL, AWS EC2 and Cloudflare
+- 🛠️ Comfortable on the server side too: Linux, Nginx, PHP-FPM, MySQL, AWS, Google Cloud and Cloudflare
 - 📍 São José dos Campos, Brazil
 
 ### 🧰 Tech stack
@@ -26,21 +26,28 @@
 <p>
   <img src="https://skillicons.dev/icons?i=wordpress,php,mysql" alt="WordPress, PHP, MySQL" />
   &nbsp;
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" height="48" />
   <img src="https://img.shields.io/badge/Gutenberg-1E1E1E?style=for-the-badge&logo=wordpress&logoColor=white" alt="Gutenberg" height="48" />
   <img src="https://img.shields.io/badge/ACF-00E4BC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Advanced Custom Fields" height="48" />
 </p>
 
 **Front-end**
 
-<p><img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript, React" /></p>
+<p><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" /></p>
 
 **Infrastructure & DevOps**
 
-<p><img src="https://skillicons.dev/icons?i=linux,nginx,aws,cloudflare,bash" alt="Linux, Nginx, AWS, Cloudflare, Bash" /></p>
+<p><img src="https://skillicons.dev/icons?i=linux,nginx,aws,gcp,cloudflare,bash" alt="Linux, Nginx, AWS, Google Cloud, Cloudflare, Bash" /></p>
 
-**Tools**
+**Tools & AI**
 
-<p><img src="https://skillicons.dev/icons?i=git,github,figma,vscode" alt="Git, GitHub, Figma, VS Code" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma" alt="Git, GitHub, Figma" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" height="48" />
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" height="48" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" height="48" />
+</p>
 
 ---
 
