@@ -17,7 +17,7 @@
 - 🎨 I turn Figma layouts into fast, maintainable websites and work closely with marketing teams
 - 🔌 Experienced integrating third-party tools, APIs and widgets into WordPress
 - 🛠️ Comfortable on the server side too: Linux, Nginx, Apache, PHP-FPM, MySQL, AWS, Google Cloud and Cloudflare
-- 📍 São José dos Campos, Brazil
+- 🌎 Working remotely from São José dos Campos, Brazil
 
 ### 🧰 Tech stack
 
