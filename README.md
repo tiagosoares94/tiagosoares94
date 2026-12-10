@@ -31,13 +31,9 @@
   <img src="https://img.shields.io/badge/ACF-00E4BC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Advanced Custom Fields" height="48" />
 </p>
 
-**Front-end**
-
-<p><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" /></p>
-
 **Infrastructure & DevOps**
 
-<p><img src="https://skillicons.dev/icons?i=linux,nginx,aws,gcp,cloudflare,bash" alt="Linux, Nginx, AWS, Google Cloud, Cloudflare, Bash" /></p>
+<p><img src="https://skillicons.dev/icons?i=linux,nginx,docker,aws,gcp,cloudflare,bash" alt="Linux, Nginx, Docker, AWS, Google Cloud, Cloudflare, Bash" /></p>
 
 **Tools & AI**
 
